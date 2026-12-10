@@ -1,6 +1,6 @@
 # Getting the Data
 
-`station_day.csv`, `station_day_by_rider.csv`, `weather_daily.csv`, `stations.csv`, and `exclusions.csv` are already in `data/processed/`. If that's all you need, just `git pull`.
+`station_day.csv`, `station_day_by_rider.csv`, `weather_daily.csv`, `stations.csv`, and `exclusions.csv` are already in `data/processed/`. Both station-day tables include flows split by bike type (columns ending in `_classic` and `_electric`). If that's all you need, just `git pull`.
 
 `trips_clean.csv` and `station_events.csv` are too big for GitHub (over 100 MB), so you need to make them yourself:
 
